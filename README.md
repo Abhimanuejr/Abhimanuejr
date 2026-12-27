@@ -1,6 +1,6 @@
 # Abhimanue J R
 
-Junior Business Analyst at Reizend Private Limited, working across business analysis, implementation, business consultancy and manual testing.
+Junior Business Analyst with 1.7 years of experience at Reizend Private Limited, working across business analysis, implementation, business consultancy and manual testing.
 
 **What I do**
 - Business analysis: requirement gathering, As-Is and To-Be process mapping, BRD and FRD, SOPs
