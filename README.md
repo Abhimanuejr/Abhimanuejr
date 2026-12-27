@@ -16,4 +16,5 @@ Junior Business Analyst at Reizend Private Limited, working across business anal
 - Requirements gathering session on site for a rubber latex processing industry in Tamil Nadu
 
 **Elsewhere**
+
 LinkedIn: linkedin.com/in/abhimanue-j-r-31218828a
