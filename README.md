@@ -12,7 +12,7 @@ Junior Business Analyst at Reizend Private Limited, working across business anal
 **Background**
 - B.Tech Computer Science, GEC Palakkad
 - Led Phase 2 implementation of the healthcare platform during a two-month onsite engagement in Abu Dhabi
-- Five months onsite business consultancy with an India-leading oil client, leading their sales force and MIS team
+- Five months onsite business consultancy with an India-leading FMCG oil client, leading their sales force and MIS team
 - Requirements gathering session on site for a rubber latex processing industry in Tamil Nadu
 
 **Elsewhere**
